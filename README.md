@@ -14,6 +14,7 @@ A RESTful task management API built with **.NET 8** and **Clean Architecture**, 
 - [Running with Docker](#running-with-docker)
 - [Local Development](#local-development)
 - [Database Migrations](#database-migrations)
+- [Continuous Integration](#continuous-integration)
 - [Project Structure](#project-structure)
 - [Branch History](#branch-history)
 
@@ -173,6 +174,11 @@ dotnet ef database update <MigrationName> --project TaskFlow.Infrastructure --st
 ```
 
 ---
+
+## Continuous Integration
+
+GitHub Actions restores and builds the .NET solution on pushes and pull requests.
+The repository does not currently include an automated test project.
 
 ## Project Structure
 
